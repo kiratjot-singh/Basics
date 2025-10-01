@@ -1,0 +1,29 @@
+ul{
+    display: flex;
+    justify-content: space-evenly;
+    height: 30px;
+    background-color: rgb(74, 207, 230);
+    color: white;
+    
+      
+}
+#outer{
+    height: 500px;
+    width: 500px;
+    background-color: aqua;
+    display: flex;
+  
+    justify-content: center;
+    align-items: center;
+
+    
+    
+}
+#inner{
+    background-color: blueviolet;
+     align-self: flex-end; 
+    height: 100px;
+    width: 100px;
+
+ 
+}
